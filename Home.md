@@ -12,7 +12,7 @@ Tutorial to create EC2 instance with linux - https://sumantmishra.medium.com/sec
 
 Generate war file - mvn clean install 
 
-java -jar service-genie-api-0.0.1-SNAPSHOT.war
+java -jar service-genie-api-0.0.1-SNAPSHOT.war &
 
 Setting static ip - https://aws.amazon.com/premiumsupport/knowledge-center/ec2-associate-static-public-ip/
 
